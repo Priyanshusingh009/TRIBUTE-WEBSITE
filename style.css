@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container {
+    background-color: lightblue;
+    width: 100%;
+    text-align: center;
+    min-height: 100vh;
+    border: 10px solid black;
+    
+}
+.content{
+    max-width: 900px;
+    margin:0 auto;
+}
+.imgcontainer,#img1{
+    width: 200px;
+    height: 200px;
+    border-radius: 200px;
+    display: flex;
+
+    
+    
+   
+}
+.footer{
+    text-align: left;
+    padding: 10px;
+    background-color: lightgrey;
+    border-top: 2px solid black;
+    
+}
+#img1{
+    
+    position: absolute;       /* removes image from normal flow */
+    top: 20px;             /* distance from top */
+    left: 20px;            /* distance from left */
+    width: 120px;          /* logo size */
+    height: auto;
+    border-radius: 50%;    /* makes it circular */
+    z-index: 1000;         /* stays above text */
+
+
+}
+#img2{
+    left: 20px;
+    width: 150px;
+    height: auto;
+    position: absolute;       /* moves with scrolling */
+    top: 400px;             /* distance from top */
+    z-index: 1000;
+    
+   
+}
